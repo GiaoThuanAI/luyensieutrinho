@@ -1,0 +1,5 @@
+{
+  "name": "APP TẠO SỐ NGẪU NHIÊN LUYỆN STN-GIÁO THUẬN AI",
+  "description": "A specialized tool to generate N random integers (0-99) formatted in rows of 10, specifically designed for data input scenarios.",
+  "requestFramePermissions": []
+}
